@@ -11,41 +11,24 @@ import Link from "next/link";
 
 const projects = [
   {
-    title: "E-commerce Platform",
-    description: "A full-featured e-commerce site with product management, user authentication, and a Stripe-integrated checkout process.",
-    techStack: ["Next.js", "TypeScript", "MongoDB", "Stripe", "Tailwind CSS"],
+    title: "Disaster Rescue Management System Using Agentic AI ",
+    description: "Developed a system with real-time decision-making and coordination for efficient rescue operations.",
+    techStack: ["PYTHON", "IMAGE PROCESSING" , "AI" , "AGENTIC AI" ],
     image: "https://picsum.photos/600/400?random=1",
     liveDemo: "#",
     github: "#",
-    aiHint: "online store"
+    // aiHint: "online store"
   },
   {
-    title: "Task Management App",
-    description: "A collaborative task management tool with drag-and-drop boards, real-time updates, and notification system.",
-    techStack: ["React", "Firebase", "Node.js", "Express", "CSS Modules"],
+    title: "Smart Traffic Optimization ",
+    description: "Developed a Smart Traffic Optimization system using IoT sensors like camera-based image sensors, IR, ultrasonic, and weather sensors to monitor real-time traffic conditions. The collected data supports LSTM-based deep learning models for improving traffic flow and reducing carbon emissions.",
+    techStack: ["IMAGE PROCESSING", "PYTHON", "SUMO", "YOLOv9", "LSTM"],
     image: "https://picsum.photos/600/400?random=2",
     liveDemo: "#",
     github: "#",
-    aiHint: "kanban board"
-  },
-  {
-    title: "IoT Smart Home Dashboard",
-    description: "A responsive dashboard to monitor and control IoT devices in a smart home environment, featuring real-time data visualization.",
-    techStack: ["Python", "Flask", "MQTT", "React", "Chart.js"],
-    image: "https://picsum.photos/600/400?random=3",
-    liveDemo: "#",
-    github: "#",
-    aiHint: "dashboard analytics"
-  },
-  {
-    title: "Portfolio Website",
-    description: "A personal portfolio website to showcase my skills and projects, built with a focus on performance and aesthetics.",
-    techStack: ["HTML", "CSS", "JavaScript", "GSAP"],
-    image: "https://picsum.photos/600/400?random=4",
-    liveDemo: "#",
-    github: "#",
-    aiHint: "portfolio website"
-  },
+    // aiHint: "kanban board"
+  }
+  
 ];
 
 const ProjectsSection = () => {

@@ -6,23 +6,19 @@ import { Progress } from "@/components/ui/progress";
 
 const skillsData = {
   frontend: [
-    { name: "HTML & CSS", level: 95 },
-    { name: "JavaScript (ES6+)", level: 90 },
-    { name: "TypeScript", level: 85 },
-    { name: "React & Next.js", level: 90 },
-    { name: "Tailwind CSS", level: 95 },
+    { name: "HTML & CSS", level: 70 },
+   
+    
   ],
   backend: [
-    { name: "Node.js & Express", level: 85 },
+   
     { name: "Python (Flask)", level: 75 },
-    { name: "MongoDB", level: 80 },
-    { name: "PostgreSQL", level: 70 },
+    
   ],
   other: [
-    { name: "IoT & MQTT", level: 80 },
+    { name: "SQL", level: 80 },
     { name: "Git & GitHub", level: 90 },
-    { name: "Docker", level: 70 },
-    { name: "Firebase", level: 85 },
+  
   ],
 };
 

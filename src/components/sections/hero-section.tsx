@@ -10,7 +10,7 @@ import AiTaglineGenerator from '../ai-tagline-generator';
 import { useState } from 'react';
 
 const HeroSection = () => {
-  const [tagline, setTagline] = useState("Full-Stack Developer | Bridging Ideas and Reality with Code");
+  const [tagline, setTagline] = useState("Data Analysis | Bridging Ideas and Reality with Code");
 
   const handleScrollTo = (id: string) => {
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
