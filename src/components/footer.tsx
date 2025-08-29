@@ -7,7 +7,7 @@ const Footer = () => {
     <footer className="bg-muted text-muted-foreground py-8">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between">
         <p className="text-sm mb-4 md:mb-0">
-          &copy; {new Date().getFullYear()} Sankalpa Dutta. All rights reserved.
+          &copy; {new Date().getFullYear()} Nirupam Paramanik. All rights reserved.
         </p>
         <div className="flex items-center space-x-2">
           <Button variant="ghost" size="icon" asChild>

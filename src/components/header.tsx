@@ -31,7 +31,7 @@ const Header = () => {
         <div className="flex items-center justify-between h-16">
           <div className="flex-shrink-0">
             <Link href="/" className="text-2xl font-headline font-bold text-primary hover:text-accent transition-colors">
-              Sankalpa Dutta
+              Nirupam Paramanik
             </Link>
           </div>
           <nav className="hidden md:flex items-center space-x-4">

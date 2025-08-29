@@ -5,8 +5,8 @@ import { Toaster } from '@/components/ui/toaster';
 import { cn } from '@/lib/utils';
 
 export const metadata: Metadata = {
-  title: 'Sankalpa Portfolio',
-  description: 'Portfolio of Sankalpa Dutta, a passionate developer.',
+  title: 'Nirupam Paramanik Portfolio',
+  description: 'Portfolio of Nirupam Paramanik, a passionate developer.',
 };
 
 export default function RootLayout({

@@ -25,7 +25,7 @@ const HeroSection = () => {
             <div className="relative mb-6">
               <Image
                 src="https://picsum.photos/id/237/200/200"
-                alt="Sankalpa Dutta"
+                alt="Nirupam Paramanik"
                 width={200}
                 height={200}
                 className="rounded-full border-4 border-primary/50 shadow-lg object-cover transition-transform duration-300 hover:scale-105"
@@ -40,7 +40,7 @@ const HeroSection = () => {
             </div>
 
             <h1 className="font-headline text-4xl md:text-6xl font-extrabold tracking-tighter mb-4 text-foreground">
-              Sankalpa Dutta
+              Nirupam Paramanik
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground max-w-xl mb-8">
               {tagline}
